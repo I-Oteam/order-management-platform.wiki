@@ -1,14 +1,15 @@
 <h1><a href=""> 🏠HOME </a></h1>
 <h1> 프로젝트 설계 </h1>
-  <ul>
+  <ol>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84#%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C"> 테이블 명세서 </a></li>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84#%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C"> ERD </a></li>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84#api-%EB%AA%85%EC%84%B8%EC%84%9C"> API 설계서 </a></li>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84#api-%EB%AA%85%EC%84%B8%EC%84%9C"> 인프라 설계서 </a></li>
 
-  </ul>
+  </ol>
 <h1> 구현 산출물 </h1>
-  <ul>
+  <ol>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%E2%9A%BD%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85"> ⚽트러블 슈팅 </a></li>
-    <li><a href=""> 🦈잘한 점 </a></li>
-  </ul>
+    <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%F0%9F%A6%88%EC%9E%98%ED%95%9C-%EC%A0%90"> 🦈잘한 점 </a></li>
+    <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC-%EC%82%AC%ED%95%AD"> 👨‍👩‍👧‍👦공통 관심 사항 </a></li>
+  </ol>
