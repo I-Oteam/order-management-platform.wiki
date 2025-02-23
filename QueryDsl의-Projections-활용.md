@@ -81,3 +81,6 @@ List<MemberDto> result = queryFactory
           .fetch()
  }
 ```
+
+**참고 페이지**
+- https://pyoungt.tistory.com/215
