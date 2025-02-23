@@ -39,7 +39,7 @@
     - UserController.java<br>
     ├── GET APIs: 2<br>
     ├── POST APIs: 2<br>
-    └── DELETE APIs: 1<br>
+    └── DELETE APIs: 1<br><br>
     ==========================<br>
     API Statistics<br>
     ==========================<br>
