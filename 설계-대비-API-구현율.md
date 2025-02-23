@@ -1,7 +1,7 @@
 # 설계 대비 API 구현율
 
 1. 프로젝트 시작 전 API 문서
-    - [(1) API 명세서](https://www.notion.so/API-1985f9eeb85f814ea5d0cc1e58bcdac7?pvs=21)
+    - [(1) API 명세서](https://github.com/I-Oteam/order-management-platform/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84#api-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 2. 프로젝트 마감 시점 API 구현<br>
     - AiController.java<br>
