@@ -48,12 +48,36 @@
 
 - Setter와 기본 생성자가 필요합니다.
     - Dto 객체는 불변 객체로 사용하는 것을 지향하기 때문에 Setter 를 사용한다는 점에서 아쉬운 부분이 있습니다.
+```java
+List<MemberDto> result = queryFactory
+          .select(Projections.bean(MemberDto.class,
+                  member.username,
+                  member.age))
+          .from(member)
+          .fetch();
+```
 
 ### Projections.field(..)
 
 - 기본 생성자가 필요하며, Dto의 필드명과 Projection의 컬럼명이 일치하면 값 매핑이 동작합니다.
     - 만약 필드명과 컬럼명이 다를 경우에는 별칭(alias)을 사용하여 매핑할 수 있습니다.
-
+```java
+List<MemberDto> result = queryFactory
+          .select(Projections.fields(MemberDto.class,
+                  member.username.as("name"),
+                  member.age))
+          .from(member)
+          .fetch();
+```
 ### Projections.construct(..)
 
 - 매핑할 필드를 매개변수로 받는 생성자가 필요합니다.  생성자를 사용하여 필드에 매핑시켜 주는 방법입니다.
+```java
+List<MemberDto> result = queryFactory
+          .select(Projections.constructor(MemberDto.class,
+                  member.username,
+                  member.age))
+          .from(member)
+          .fetch()
+ }
+```
