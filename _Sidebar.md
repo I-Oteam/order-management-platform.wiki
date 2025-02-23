@@ -14,4 +14,5 @@
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%E2%9A%BD%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85"> ⚽트러블 슈팅 </a></li>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%F0%9F%A6%88%EC%9E%98%ED%95%9C-%EC%A0%90"> 🦈잘한 점 </a></li>
     <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC-%EC%82%AC%ED%95%AD"> 👨‍👩‍👧‍👦공통 관심 사항 </a></li>
+    <li><a href="https://github.com/I-Oteam/order-management-platform/wiki/%EC%84%A4%EA%B3%84-%EB%8C%80%EB%B9%84-API-%EA%B5%AC%ED%98%84%EC%9C%A8"> 📊설계대비 구현율 </a></li>
   </ol>
