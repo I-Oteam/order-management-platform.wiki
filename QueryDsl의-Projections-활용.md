@@ -1,4 +1,4 @@
-# QueryDsl의 Projections 활용
+## QueryDsl의 Projections 활용
 
 - Projections는 QueryDsl에서 제공하는 쿼리 결과의 dto 매핑을 위한 기능입니다.
 - 불필요한 컬럼의 조회를 방지해 쿼리 조회시 발생하는 통신 비용을 줄일 수 있습니다.
