@@ -20,10 +20,10 @@ Spring MVC에서 컨트롤러 메서드 호출 전에 요청 파라미터를 변
 
 1. DispatcherServlet → **HandlerAdapter**
 2. **HandlerAdapter**
-    1. **`Request Mapping Handler Adapter**(HadlerAdapter의 구현체)` 가 Controller 실행 전에 
-    **`Handler Method Argument Resolver`**를 사용하여 **요청 파라미터 변환**
-3. **`Handler Method Argument Resolver`**는 요청 파라미터를 변환하여 **`Handler Adapter`**로 반환
-4. **`Handler Adapter`**는 이 값들을 가지고 Controller 메서드 호출
+    1. `Request Mapping Handler Adapter(HadlerAdapter의 구현체)` 가 Controller 실행 전에  
+    `Handler Method Argument Resolver`를 사용하여 **요청 파라미터 변환**
+3. `Handler Method Argument Resolver`는 요청 파라미터를 변환하여 **`Handler Adapter`**로 반환
+4. `Handler Adapter`는 이 값들을 가지고 Controller 메서드 호출
 
 # PageableHandlerMethodArgumentResolver 란?
 
