@@ -47,6 +47,8 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
 ## 구현
 
 - spring-logback.xml 파일을 생성하여 로깅 설정을 작성합니다.
+  - info 레벨의 로그와 warn 이상의 로그를 분리하여 파일로 생성하기 위한 appender 설정 파일을 생성합니다.
+    - info-file-appender.xml와 error-file-appender.xml 를 작성하였습니다.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
