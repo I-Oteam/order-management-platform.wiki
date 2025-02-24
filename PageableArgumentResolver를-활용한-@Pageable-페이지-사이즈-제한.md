@@ -60,18 +60,55 @@ PageableArgumentResolver를 활용하여 페이지 사이즈 제한을 하게되
 
 요구되는 제한 사항도 간단한 조건이었기에 유연한 커스터마이징보다는 간단하고 안전한 구현에 초점을 맞추었습니다.
 
+## 코드 작성
+**— As is**
+```
+private int validatePageSize(int pageSize) {
+	if (Set.of(10, 30, 50).contains(pageSize))
+		return pageSize;
+	throw new CustomApiException(BaseException.INVALID_PAGESIZE);
+}
+```
+
+**— To be**
+```
+public class CustomPageableArgumentResolver extends PageableHandlerMethodArgumentResolver {
+
+	private static final Set<Integer> ALLOWED_PAGE_SIZES = Set.of(10, 30, 50); // 사이즈 제한
+	private static final int DEFAULT_PAGE_SIZE = 10; // 기본값
+
+	@Override
+	public Pageable resolveArgument(MethodParameter methodParameter,
+		ModelAndViewContainer mavContainer,
+		NativeWebRequest webRequest,
+		WebDataBinderFactory binderFactory) {
+
+		Pageable pageable = super.resolveArgument(methodParameter, mavContainer, webRequest, binderFactory);
+
+		int pageSize = pageable.getPageSize();
+
+		// 요청된 페이지 사이즈가 허용된 값이 아닐 경우 기본값으로 설정
+		if (!ALLOWED_PAGE_SIZES.contains(pageSize)) {
+			return PageRequest.of(pageable.getPageNumber(), DEFAULT_PAGE_SIZE, pageable.getSort());
+		}
+
+		return pageable;
+	}
+}
+```
+
+
 ## 적용 결과
 
-**— 적용 전**
+**— As is**
 ![image](https://github.com/user-attachments/assets/8f8f6ee2-9070-48a8-a151-a85fcc514d83)
-
 
 - 정해둔 페이지 외에 다른 페이지가 들어오면 exception을 반환하도록 예외처리를 진행했습니다.
 
-**— 적용 후**  
+
+**— To be**  
 
 ![image 1](https://github.com/user-attachments/assets/e801d183-a213-4c13-a452-70c8117679b2)
-
 
 ![image 2](https://github.com/user-attachments/assets/2cf05cae-9243-47e0-8f2b-5db6b75c5982)
 
