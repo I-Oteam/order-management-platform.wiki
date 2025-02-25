@@ -36,7 +36,9 @@ ENTRYPOINT ["java", "-jar", "/app.jar"]
 
 ### 서버 환경에서 도커 이미지 용량 확인
 
-![기존 빌드 도커 이미지 size : 543MB > multi build stage 적용 도커 이미지 size : 325MB](https://github.com/user-attachments/assets/be6e095d-59b0-415c-b3fb-9bdf1b3439fa)
+![멀티빌드스테이지](https://github.com/user-attachments/assets/4aa327c0-ead2-454c-b5c9-c83f4a4ca87d)
+
+기존 빌드 도커 이미지 size : 543MB > multi build stage 적용 도커 이미지 size : 325MB
 
 ## 관련 질문
 
