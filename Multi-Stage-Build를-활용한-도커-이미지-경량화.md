@@ -38,7 +38,6 @@ ENTRYPOINT ["java", "-jar", "/app.jar"]
 
 ![기존 빌드 도커 이미지 size : 543MB > multi build stage 적용 도커 이미지 size : 325MB](https://github.com/user-attachments/assets/be6e095d-59b0-415c-b3fb-9bdf1b3439fa)
 
-
 ## 관련 질문
 
 Multi-Stage Build를 적용하는 과정에서, 팀원 중 한 분이 **“왜 빌드할 때에는 JDK를 사용하고 실행할 때에는 JRE를 사용하는가?”** 라는 질문을 하셨습니다. 그리고 **“빌드할 때부터 JRE를 사용하면 안 되는가?”** 에 대한 논의도 있었습니다.
