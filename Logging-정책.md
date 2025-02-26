@@ -27,7 +27,7 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
 - Log4j를 토대로 만들어진 로깅 프레임워크 중 하나로 SLF4J의 구현체입니다.
 - 스프링 프레임워크에서 채택하여 사용되어 지고 있습니다.
 
-### logback 설정요소
+## logback 설정요소
 
 **Logger**
 
@@ -74,6 +74,7 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
         </encoder>
     </appender>
 
+    <!-- 프로파일에 따라 로깅 정책을 다르게 작성할 수 있습니다. -->
     <springProfile name="!(prod|dev)">
         <root level="INFO">
             <appender-ref ref="CONSOLE"/>
@@ -103,6 +104,7 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
 
 <included>
     <appender name="INFO_LOG" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!-- 해당 파일 appender에서는 INFO 레벨의 로그만 수집합니다. -->
         <filter class="ch.qos.logback.classic.filter.LevelFilter">
             <level>info</level>
             <onMatch>ACCEPT</onMatch>
@@ -137,7 +139,8 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
 
 <included>
     <appender name="ERROR_LOG" class="ch.qos.logback.core.rolling.RollingFileAppender">
-		    <!-- 특정 로그 레벨을 임계점으로 필터링 수행 -->
+        <!-- 해당 파일 appender 에서는 warn 이상의 로그를 수집합니다. -->
+        <!-- 특정 로그 레벨을 임계점으로 필터링 수행 -->
         <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
             <level>WARN</level>
         </filter>
