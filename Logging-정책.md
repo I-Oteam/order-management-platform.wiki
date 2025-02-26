@@ -166,7 +166,7 @@ SLF4J, Logback 과 같은 로깅 프레임워크를 통해 로깅을 수행합�
 </included>
 ```
 
-### 요청/응답 로깅 필터
+## 요청/응답 로깅 필터
 ```java
 @Slf4j
 @Component
