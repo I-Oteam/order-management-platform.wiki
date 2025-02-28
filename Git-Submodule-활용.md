@@ -52,6 +52,7 @@ cd ..
 git submodule status
 ```
 
+---
 ### 빌드 시에 .env 파일 복사하기
 
 ```
